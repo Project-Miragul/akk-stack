@@ -10,7 +10,7 @@ ENV PUID=${PUID}
 ARG PGID=1000
 ENV PGID=${PGID}
 
-ENV TZ=${TZ:-US/Central}
+ENV TZ=${TZ:-US/Eastern}
 
 ENV CC=${CC:-/usr/bin/clang}
 ENV CXX=${CXX:-/usr/bin/clang++}

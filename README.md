@@ -2,13 +2,13 @@
 
 <p align="center">
  
-<img src="https://github.com/Akkadius/akk-stack/assets/3319450/d276736b-622a-4bd6-a9eb-c9fdc48b3259" alt="AkkStack">
+<img src="https://github.com/Project-Miragul/akk-stack/assets/akk-stack.png" alt="AkkStack">
 
 AkkStack is a simple Docker Compose environment that is augmented with developer and operator focused tooling for running EverQuest Emulator servers
 
 You can have an entire server running within minutes, configured and ready to go for development or production use
 
-**The README for this project has gotten far too large, we have moved to a** [dedicated documentation space within the EverQuest Emulator Docs](https://docs.eqemu.io/akk-stack/introduction/)
+**The README for this project has gotten far too large, we have moved to a** [dedicated documentation space within the EverQuest Emulator Docs](https://docs.eqemu.dev/akk-stack/introduction/)
 
 </p>
 
